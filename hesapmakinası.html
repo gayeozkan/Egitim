@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+  <head>
+    <title>hesap makinası</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: lightcoral;
+        }
+        input,
+        button
+        {
+            padding:10px;
+            font-size: 16px;
+            margin: 5px;
+            border-radius: 15px;
+            border: 1px solid red;
+
+        }
+        button {
+            background-color: seagreen;
+            color: white;
+            cursor:pointer;
+        }
+        button:hover{
+            background-color: gray;
+        }
+        h1{
+            color: red;
+        }
+        h2{
+            color:blue
+        }
+    </style>
+  </head>
+
+    <h1>Kolay Hesap Makinasi</h1>
+    <input type="number" id="sayi1" placeholder="ilk sayı"></input>
+     <input type="number" id="sayi2" placeholder="ikinci sayı"></input>
+    <button onclick="topla()">+</button>
+    <button onclick="cikart()">-</button>
+    <button onclick="carp()">*</button>
+    <button onclick="bol()">/</button>
+    <h2 id="sonucEkrani">Sonuç</h2>
+    <script> 
+    let kutu1=document.getElementById("sayi1");
+    let kutu2=document.getElementById("sayi2");
+    let sonucYazisi=document.getElementById("sonucEkrani");
+//Toplama İşlemi
+function topla(){
+    let s1=Number(kutu1.value);
+    let s2=Number(kutu2.value);
+    let sonuc=s1+s2;
+    sonucYazisi.innerText="Sonuç:"+sonuc;
+}
+//Çıkarma İşlemi
+function cikart(){
+    let s1=Number(kutu1.value);
+    let s2=Number(kutu2.value);
+    let sonuc =s1 - s2;
+    sonucYazisi.inner.text="Sonuç:"+ sonuc;
+}
+function carp (){
+    let s1=Number(kutu1.value);
+    let s2=Number(kutu2.value);
+    let sonuc =s1*s2;
+    sonucYazisi.innerText="Sonuç:"+sonuc;
+}
+function bol () {
+    let s1=Number(kutu1.value);
+    let s2=Number(kutu2.value);
+    let sonuc =s1/s2;
+    sonucYazisi.innerHTML="Sonuç:"+sonuc;
+}
+    </script>
+</html>
