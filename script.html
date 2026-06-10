@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JavaScript DOM Demo</title>
+    <link rel="stylesheet" href="style.css"
+  </head>
+  <body>
+    <div class="box">
+      <p id="text">eski yazı</p>
+      <button onclick="changeHtml()">innerhtml değiştir</button>
+    </div>
+    <div class="box">
+      <img id="img" src="test.jpg" />
+      <button onclick="changeImage()">Resmi değiştir</button>
+    </div>
+    <p class="mesaj">Birinci Mesaj</p>
+    <p class="mesaj">İkinci Mesaj</p>
+    <p class="mesaj">Üçüncü Mesaj</p>
+    <button onclick="f2()">querySelector-sadece ilkini seç</button>
+
+    <ul>
+      <li class="meyve">Elma</li>
+      <li class="meyve">Muz</li>
+      <li class="meyve">Çilek</li>
+    </ul>
+    <button onclick="f3()">querySelectorAll-hepsini seç</button>
+    <script>
+      function changeHtml() {
+        document.getElementById("text").innerHTML = "yeni yazı";
+      }
+      function changeImage() {
+        document.getElementById("img").src = "https://picsum.photos/536/354";
+      }
+      function f2() {
+        document.querySelector(".mesaj").style.backgroundColor = "lightblue";
+      }
+      function f3() {
+        document.querySelectorAll(".meyve").forEach(function (el) {
+          el.style.color = "green";
+        });
+      }
+    </script>
+  </body>
+</html>
